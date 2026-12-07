@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Iron Log icon: a loaded barbell on the app's dark background -->
+  <rect width="512" height="512" fill="#0a0a0a"/>
+  <!-- bar -->
+  <rect x="96" y="246" width="320" height="20" rx="6" fill="#d4d4d4"/>
+  <!-- sleeves -->
+  <rect x="104" y="240" width="40" height="32" rx="6" fill="#a3a3a3"/>
+  <rect x="368" y="240" width="40" height="32" rx="6" fill="#a3a3a3"/>
+  <!-- left plates (big, medium) -->
+  <rect x="144" y="166" width="34" height="180" rx="8" fill="#dc2626"/>
+  <rect x="182" y="196" width="22" height="120" rx="6" fill="#ef4444"/>
+  <!-- right plates (medium, big) -->
+  <rect x="308" y="196" width="22" height="120" rx="6" fill="#ef4444"/>
+  <rect x="334" y="166" width="34" height="180" rx="8" fill="#dc2626"/>
+</svg>
